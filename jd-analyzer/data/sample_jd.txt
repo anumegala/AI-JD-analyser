@@ -1,0 +1,9 @@
+We are hiring a Python/Django Developer to build REST APIs and backend services.
+Responsibilities include designing and implementing scalable APIs, integrating with PostgreSQL,
+writing unit tests (pytest), containerizing services with Docker, and deploying on AWS.
+Required skills: Python, Django (DRF), REST API, SQL (PostgreSQL), Git/GitHub, Docker, Linux.
+Nice to have: FastAPI, CI/CD (GitHub Actions), Kubernetes.
+
+for run command:
+PS D:\jd-analyzer> D:/jd-analyzer/.venv/Scripts/Activate.ps1
+(.venv) PS D:\jd-analyzer>  streamlit run src/app_streamlit.py
